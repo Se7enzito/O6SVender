@@ -1,4 +1,48 @@
 name: O6SVender
 version: '${project.version}'
 main: org.bernardo.o6svender.O6SVender
-api-version: '1.16'
+authors: ['Se7enzito', 'm4trixdev']
+website: https://github.com/Se7enzito
+description: Plugin com sistema de vendas
+api-version: 1.13
+depend: [Vault]
+softdepend: [PlayerPoints, yPoints, JH_Shop, AtlasEconomiaSecundaria, yCash, LegendaryEconomy, NextEconomy]
+
+commands:
+  vender:
+    description: Menu de venda de drops dos mobs
+    aliases: [sell, venda, drops]
+    usage: /<command>
+    permission: o6svender.use
+
+permissions:
+  o6svender.use:
+    description: Permite usar o comando /vender
+    default: true
+  o6svender.admin:
+    description: Acesso total ao plugin
+    default: op
+  o6svender.slot.10:
+    description: 10 slots de venda (padrão)
+    default: true
+  o6svender.slot.20:
+    description: 20 slots de venda
+    default: false
+  o6svender.slot.30:
+    description: 30 slots de venda
+    default: false
+  o6svender.slot.40:
+    description: 40 slots de venda
+    default: false
+  o6svender.multiplier.1.2:
+    description: Multiplicador 1.2x para venda
+    default: false
+  o6svender.multiplier.1.5:
+    description: Multiplicador 1.5x para venda
+    default: false
+  o6svender.multiplier.2.0:
+    description: Multiplicador 2.0x para venda
+    default: false
+  o6svender.multiplier.3.0:
+    description: Multiplicador 3.0x para venda
+    default: false
