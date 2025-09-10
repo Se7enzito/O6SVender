@@ -1,0 +1,4 @@
+name: O6SVender
+version: '${project.version}'
+main: org.bernardo.o6svender.O6SVender
+api-version: '1.16'
